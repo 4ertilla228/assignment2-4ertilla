@@ -1,4 +1,4 @@
-const model = require('../midels/contacts.model');
+const model = require('../models/contacts.model');
 const { replace, update } = require('../models/contacts.model');
 
 function sendNotFound(res){
